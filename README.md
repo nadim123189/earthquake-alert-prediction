@@ -60,8 +60,7 @@ DS 3000 final project at Northeastern University, by Nadim-Marc El Achkar and Ja
 
 ## Repository Structure
 
-* `notebooks/02_phase2_proof_of_concept.ipynb`: API pulls, cleaning, merging with World Bank data, four charts, a t test, model checking functions, baselines, and ethical considerations
-* `notebooks/03_final_models.ipynb`: the final pipeline, both models, and every number and figure in the final report
+* `notebook/03_final_models.ipynb`: the final pipeline, both models, and every number and figure in the final report
 * `report/DS3000_Final_Report.pdf`: final report
 * `presentation/DS3000_Final_Presentation.pdf`: final presentation slides
 * `data/`: saved USGS snapshot and notes on the data
@@ -74,7 +73,7 @@ DS 3000 final project at Northeastern University, by Nadim-Marc El Achkar and Ja
 git clone https://github.com/nadim123189/earthquake-alert-prediction.git
 cd earthquake-alert-prediction
 pip install -r requirements.txt
-jupyter notebook notebooks/03_final_models.ipynb
+jupyter notebook notebook/03_final_models.ipynb
 ```
 
 Run all cells. The notebook calls the USGS and World Bank APIs directly, so it needs an internet connection and no API keys. It cleans and merges the data, saves it as `earthquakes_final.csv`, trains both models, and prints every number used in the report. All splits use `random_state=42`, so the models give the same results each time on the same data.
