@@ -15,12 +15,6 @@ DS 3000 final project at Northeastern University, by Nadim-Marc El Achkar and Ja
 
 **[Final report (PDF)](report/DS3000_Final_Report.pdf)** · **[Presentation slides (PDF)](presentation/DS3000_Final_Presentation.pdf)**
 
-## Project Status
-
-* Phase I, project proposal: done
-* Phase II, proof of concept (data pipeline, cleaning, merging, charts, and model checking functions): done
-* Phase III, final models (a linear regression we built from scratch, and a scikit-learn decision tree): done
-
 ## Models
 
 * **Model 1, linear regression (built by us):** predicts shaking (MMI) from magnitude and depth. Written from scratch in NumPy with the normal equation, and checked against scikit-learn's `LinearRegression`, which gives the same weights.
@@ -66,7 +60,6 @@ DS 3000 final project at Northeastern University, by Nadim-Marc El Achkar and Ja
 
 ## Repository Structure
 
-* `notebooks/01_project_proposal.ipynb`: the problem, the data source, first charts, and the plan for both questions
 * `notebooks/02_phase2_proof_of_concept.ipynb`: API pulls, cleaning, merging with World Bank data, four charts, a t test, model checking functions, baselines, and ethical considerations
 * `notebooks/03_final_models.ipynb`: the final pipeline, both models, and every number and figure in the final report
 * `report/DS3000_Final_Report.pdf`: final report
