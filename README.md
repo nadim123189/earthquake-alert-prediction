@@ -64,8 +64,8 @@ DS 3000 final project at Northeastern University, by Nadim-Marc El Achkar and Ja
 * `report/DS3000_Final_Report.pdf`: final report
 * `presentation/DS3000_Final_Presentation.pdf`: final presentation slides
 * `data/`: saved USGS snapshot and notes on the data
-* `images/`: charts exported from the Phase II and final notebooks
-* `requirements.txt`: Python packages needed to run the notebooks
+* `images/`: charts exported from the final notebook
+* `requirements.txt`: Python packages needed to run the notebook
 
 ## How to Run
 
